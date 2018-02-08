@@ -1,1 +1,1 @@
-Welcome to the bitfolio wiki!
+[FAQ English](https://github.com/timefrancesco/bitfolio/wiki/FAQ)
