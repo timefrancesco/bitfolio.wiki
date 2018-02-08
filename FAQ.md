@@ -1,5 +1,3 @@
-# FAQ  
-
 **I can’t choose the currency when adding a transaction**  
 Transactions use the default currency, you can set it in _Settings_, tap the cob icon on the tab bar and choose you default currency. 
 
