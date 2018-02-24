@@ -5,14 +5,14 @@ If the switch in OFF: the price paid and percentage gain for the asset are calcu
 
 Example with Switch ON:  
 BUY transaction 1 ETH, Paid 500  
-EXCHANGE transaction 0.5 ETH to 1 DASH, coin price inserted is 250
-Price paid for DASH = 250 (inserted by the user)
-If 1 DASH is now still 250 the percentage gain is 0%
+EXCHANGE transaction 0.5 ETH to 1 DASH, coin price inserted is 250  
+Price paid for DASH = 250 (inserted by the user)  
+If 1 DASH is now still 250 the percentage gain is 0%  
 
 Example with Switch OFF:  
 BUY transaction 1 ETH, Paid 500  
-EXCHANGE transaction 0.8 ETH to 1 DASH
-Price paid for 1 DASH = 400 (calculated using the price paid for ETH, while currently it's 500)
+EXCHANGE transaction 0.8 ETH to 1 DASH  
+Price paid for 1 DASH = 400 (calculated using the price paid for ETH, while currently it's 500)  
 Percentage gain is now +27%  
 
 **I can’t choose the currency when adding a transaction**  
