@@ -1,3 +1,20 @@
+**What does `Use coin price` do? What is it?**  
+It is used to calculate the values for Exchange transactions.  
+If the switch is ON: the price paid and percentage gain for the asset are calculated using the value inserted into the `Coin price` field when adding an Exchange transaction.  
+If the switch in OFF: the price paid and percentage gain for the asset are calculated using the average price paid for the source coin.  
+
+Example with Switch ON:  
+BUY transaction 1 ETH, Paid 500  
+EXCHANGE transaction 0.5 ETH to 1 DASH, coin price inserted is 250
+Price paid for DASH = 250 (inserted by the user)
+If 1 DASH is now still 250 the percentage gain is 0%
+
+Example with Switch OFF:  
+BUY transaction 1 ETH, Paid 500  
+EXCHANGE transaction 0.8 ETH to 1 DASH
+Price paid for 1 DASH = 400 (calculated using the price paid for ETH, while currently it's 500)
+Percentage gain is now +27%  
+
 **I can’t choose the currency when adding a transaction**  
 Transactions use the default currency, you can set it in _Settings_, tap the cob icon on the tab bar and choose you default currency. 
 
