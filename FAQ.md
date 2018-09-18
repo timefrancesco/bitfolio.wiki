@@ -1,32 +1,10 @@
-**What does `Use coin price` do? What is it?**  
-It is used to calculate the values for Exchange transactions.  
-If the switch is ON: the price paid and percentage gain for the asset are calculated using the value inserted into the `Coin price` field when adding an Exchange transaction.  
-If the switch in OFF: the price paid and percentage gain for the asset are calculated using the average price paid for the source coin.  
-  
-Example with Switch ON:  
-```
-BUY transaction 1 ETH, Paid 500  
-EXCHANGE transaction 0.5 ETH to 1 DASH, coin price inserted is 250  
-Price paid for DASH = 250 (inserted by the user)  
-If 1 DASH is now still 250 the percentage gain is 0%  
-```
-
-Example with Switch OFF:  
-```
-BUY transaction 1 ETH, Paid 500  
-EXCHANGE transaction 0.8 ETH to 1 DASH  
-Price paid for 1 DASH = 400 (calculated using the price paid for ETH, while currently it's 500)  
-Percentage gain is now +27%  
-```
-
 **I can’t choose the currency when adding a transaction**  
 Transactions use the default currency, you can set it in _Settings_, tap the cob icon on the tab bar and choose you default currency. 
 
 
 **The value displayed in Bitfolio doesn’t reflect what I see on the exchange**  
-Bitfolio uses the exchange APIs to get the current value of the coin, but there might be few cases where they differ such as:  
-* If the selected an exchange doesn’t support all the coins in your portfolio, Bitfolio gets the current price from Coinmarketcap.com  
-* Exchanges display bid and ask value, usually Bitfolio tries to get the value of the last transaction made, which could be either buy or sell.
+Bitfolio uses CryptoCompare.com API service to get the price of the coins.  
+The price from CryptoCompare is usually an average of the current prices among all exchanges, so it will be different from your specific exchange.
 
 
 **How does sale and sell transactions impact calculations?**  
