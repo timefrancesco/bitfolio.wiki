@@ -1,6 +1,6 @@
 ## iOS
 Your data is stored on your device and (if enabled) inside your iCloud account's private database.  
-We have no access to your data and we will never sell it to anyone.  
+We have no access to your data.  
 
 ## Android
 We use Firebase to store your data (ticker configurations, transactions details ad preferences) and sync it across devices.  
