@@ -5,4 +5,4 @@ To be able to import the transactions, the csv file should follow this pattern:
 
 The fields starting with `Exc` only apply to exchange transactions and they can be empty.  
 
-[Download the example csv file](https://github.com/timefrancesco/bitfolio/blob/master/template.csv)
+[Example](https://github.com/timefrancesco/bitfolio/blob/master/template.csv)
